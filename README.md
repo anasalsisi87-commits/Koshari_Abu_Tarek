@@ -14,4 +14,4 @@ Responsive website for the famous Egyptian restaurant Abu Tarek.
 - CSS3
 
 ## 👨‍💻 Author
-**Anas Elsisy** | [LinkedIn](www.linkedin.com/in/anas-alsisi-8b4412411)
+**Anas Elsisy** | [LinkedIn](https://www.linkedin.com/in/anas-alsisi-8b4412411)
